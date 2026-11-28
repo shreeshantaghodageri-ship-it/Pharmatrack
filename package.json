@@ -1,0 +1,17 @@
+{
+  "name": "pharma-treck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pharma Treck — Intelligent Pharmaceutical Logistics and Security Monitoring System",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n BACKEND,FRONTEND -c teal,blue \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "test": "npm --prefix backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
+

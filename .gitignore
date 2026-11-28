@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+backend/dist/
+frontend/dist/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Database files
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+backend/data/
+
+# Private uploads
+uploads/
+
+# Logs and cache
+*.log
+.cache/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
